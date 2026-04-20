@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Excello</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { background: #f5f5f5; color: #202124; }
+  .container { max-width: 800px; margin: 20px auto; background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); overflow: hidden; }
+  
+  .header { padding: 20px; border-bottom: 1px solid #e0e0e0; }
+  .header h1 { font-size: 28px; margin-bottom: 8px; }
+  .rating { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #555; }
+  .rating .stars { color: #e7711b; font-weight: bold; }
+  .rating .reviews { color: #1a73e8; cursor: pointer; }
+  
+  .tabs { display: flex; border-bottom: 1px solid #e0e0e0; padding: 0 20px; }
+  .tab { padding: 14px 16px; cursor: pointer; color: #5f6368; font-weight: 500; border-bottom: 3px solid transparent; }
+  .tab.active { color: #1a73e8; border-bottom-color: #1a73e8; }
+  
+  .media { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 12px; }
+  .media .item { background: #ddd; height: 110px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #777; font-size: 12px; }
+  
+  .actions { display: flex; justify-content: space-around; padding: 12px 20px; border-top: 1px solid #e0e0e0; border-bottom: 1px solid #e0e0e0; }
+  .action-btn { background: none; border: none; color: #1a73e8; cursor: pointer; font-size: 14px; padding: 8px 12px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .action-btn:hover { background: #f1f3f4; border-radius: 4px; }
+  
+  .info { padding: 20px; }
+  .info-row { display: flex; align-items: flex-start; gap: 16px; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+  .info-row .icon { color: #5f6368; width: 20px; }
+  .info-row .text { flex: 1; font-size: 14px; }
+  .info-row a { color: #1a73e8; text-decoration: none; }
+  
+  .status-open { color: #1e8e3e; font-weight: 500; }
+  .status-closed { color: #d93025; font-weight: 500; }
+  
+  .reviews-section { padding: 20px; border-top: 8px solid #f5f5f5; }
+  .reviews-section h2 { font-size: 18px; margin-bottom: 12px; }
+  .star-rating { font-size: 20px; color: #e7711b; margin-bottom: 8px; }
+  
+  .source { display: flex; gap: 12px; padding: 16px 20px; border-top: 1px solid #f0f0f0; }
+  .source .logo { width: 50px; height: 50px; background: #e0e0e0; border-radius: 4px; }
+  .source .details h3 { font-size: 14px; color: #1a73e8; }
+  .source .details p { font-size: 13px; color: #555; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Header -->
+  <div class="header">
+    <h1>Cafe Excello</h1>
+    <div class="rating">
+      <span class="stars">4.1 ★★★★☆</span>
+      <span class="reviews">(702)</span>
+      <span>· $1–20 · Cafe ·</span>
+      <span class="status-closed">Closed</span>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <div class="tab active">Overview</div>
+    <div class="tab">Reviews</div>
+    <div class="tab">Photos</div>
+    <div class="tab">Menu</div>
+    <div class="tab">About</div>
+  </div>
+
+  <!-- Media / Photos -->
+  <div class="media">
+    <div class="item">Video 0:10</div>
+    <div class="item">Video 0:03</div>
+    <div class="item">View all</div>
+  </div>
+
+  <!-- Actions -->
+  <div class="actions">
+    <button class="action-btn">📞<span>Call</span></button>
+    <button class="action-btn">🧭<span>Directions</span></button>
+    <button class="action-btn">🔗<span>Share</span></button>
+    <button class="action-btn">💾<span>Save</span></button>
+    <button class="action-btn">📋<span>Menu</span></button>
+  </div>
+
+  <!-- Info -->
+  <div class="info">
+    <div class="info-row">
+      <div class="icon">📍</div>
+      <div class="text">
+        99 Spring St, Melbourne VIC 3000, Australia<br>
+        <small>Located in: 99 Spring Street</small>
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="icon">🕒</div>
+      <div class="text">
+        <span class="status-closed">Closed</span> · Opens soon · 6 am
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="icon">💰</div>
+      <div class="text">
+        $1–20 per person<br>
+        <small>Reported by 224 people</small>
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="icon">📞</div>
+      <div class="text"><a href="tel:+61396500990">+61 3 9650 0990</a></div>
+    </div>
+  </div>
+
+  <!-- Reviews -->
+  <div class="reviews-section">
+    <h2>Reviews</h2>
+    <div class="star-rating">★★★★☆ 4.1</div>
+    <p>Based on 702 reviews</p>
+    <div style="margin-top: 12px;">
+      <p>★★★★★ 5</p>
+      <p>★★★★☆ 4</p>
+      <p>★★★☆☆ 3</p>
+      <p>★★☆☆☆ 2</p>
+      <p>★☆☆☆☆ 1</p>
+    </div>
+  </div>
+
+  <!-- Tripadvisor Source -->
+  <div class="source">
+    <div class="logo"></div>
+    <div class="details">
+      <h3>Tripadvisor</h3>
+      <a href="https://www.tripadvisor.in" target="_blank">https://www.tripadvisor.in</a>
+      <p><strong>CAFE EXCELLO, Melbourne - Central Business District - Restaurant</strong></p>
+      <p>Cafe Excello, Melbourne: See 231 unbiased reviews of Cafe Excello, rated 4.2 of 5 on Tripadvisor and ranked #189 of 3745 restaurants in Melbourne.</p>
+      <p>⭐ 4.2 (231) · ₹₹ - ₹₹₹ · <a href="#">View the menu</a></p>
+    </div>
+  </div>
+
+  <!-- Instagram Source -->
+  <div class="source">
+    <div class="logo"></div>
+    <div class="details">
+      <h3>Instagram</h3>
+      <a href="https://www.instagram.com" target="_blank">https://www.instagram.com</a>
+      <p><strong>Cafe Excello on Instagram • Photos and Videos</strong></p>
+      <p>99 Spring Street, Melbourne, VIC 3000. Coffee shop • 549 posts. $$$$ • Closed. +61 3 9650 0990</p>
+    </div>
+  </div>
+
+  <!-- Photo Gallery -->
+  <div class="reviews-section">
+    <h2>Photos</h2>
+    <div class="media" style="padding: 0;">
+      <div class="item">Photo 1</div>
+      <div class="item">Photo 2</div>
+      <div class="item">Photo 3</div>
+      <div class="item">Photo 4</div>
+      <div class="item">Photo 5</div>
+      <div class="item">Photo 6</div>
+      <div class="item">Photo 7</div>
+      <div class="item">Photo 8</div>
+      <div class="item">Photo 9</div>
+      <div class="item">Photo 10</div>
+      <div class="item">Photo 11</div>
+      <div class="item">Photo 12</div>
+      <div class="item">Photo 13</div>
+      <div class="item">Photo 14</div>
+      <div class="item">Photo 15</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
